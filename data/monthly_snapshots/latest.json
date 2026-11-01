@@ -1,13 +1,12 @@
 {
   "schema": "mbr-v2",
   "palette": "obsidian",
-  "target_month": "2026-09",
-  "target_month_formatted": "September 2026",
+  "target_month": "2026-10",
+  "target_month_formatted": "October 2026",
   "report_title": "State of Bitcoin Core \u2014 Monthly Intelligence Report",
-  "generated_at": "2026-10-05T14:06:52",
-  "data_through": "2026-10-05",
+  "generated_at": "2026-11-01T06:00:09",
+  "data_through": "2026-11-01",
   "months": [
-    "2025-09",
     "2025-10",
     "2025-11",
     "2025-12",
@@ -19,10 +18,10 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
   ],
   "month_labels": [
-    "Sep '25",
     "Oct '25",
     "Nov '25",
     "Dec '25",
@@ -34,22 +33,23 @@
     "Jun '26",
     "Jul '26",
     "Aug '26",
-    "Sep '26"
+    "Sep '26",
+    "Oct '26"
   ],
   "headline": {
-    "title": "September merges rose 69% YoY to 144 as 32.0rc2 entered testing \u2014 Sebastian Kung merged 42%.",
+    "title": "October merges rose 49% YoY to 148 led by Ipc: support per-address max-connections options on -ipcbind \u2014 Michael Ford merged 45%.",
     "takeaways": [
       {
         "label": "What Shipped",
-        "text": "Wallet: Add importdescriptors interface (#34861); Wallet: Add `maxfeerate` wallet startup option (#29278)."
+        "text": "Ipc: support per-address max-connections options on -ipcbind (#35037); Allow non-standard scripts with -acceptnonstdtxn=1 (test net\u2026 (#29843)."
       },
       {
         "label": "Review Health",
-        "text": "125 human reviewers (-7% YoY); median time-to-merge 6.9d (12-mo median 8.2d)."
+        "text": "140 human reviewers (+8% YoY); median time-to-merge 7.8d (12-mo median 8.2d)."
       },
       {
         "label": "Governance",
-        "text": "Merges by Sebastian Kung 42%, Michael Ford 35%, Ava Chow 16%. 424 PRs open at month end, 62 older than a year."
+        "text": "Merges by Michael Ford 45%, Reproducibility Matters 43%, Hennadii Stepanov 6%. 463 PRs open at month end, 63 older than a year."
       }
     ]
   },
@@ -57,15 +57,14 @@
     {
       "key": "merged",
       "label": "PRs merged \u00b7 bitcoin/bitcoin",
-      "display": "144",
-      "sub": "vs 85 in Sep '25",
+      "display": "148",
+      "sub": "vs 99 in Oct '25",
       "unit": "",
-      "value": 144,
-      "yoy_pct": 69.41176470588235,
-      "yoy_prev": 85,
-      "mom_pct": -3.3557046979865772,
+      "value": 148,
+      "yoy_pct": 49.494949494949495,
+      "yoy_prev": 99,
+      "mom_pct": 2.7777777777777777,
       "trend": [
-        85,
         99,
         91,
         90,
@@ -77,24 +76,24 @@
         107,
         116,
         149,
-        144
+        144,
+        148
       ],
-      "median_12": 109.5,
-      "p10_12": 89.1,
-      "p90_12": 148.4
+      "median_12": 114.0,
+      "p10_12": 90.1,
+      "p90_12": 148.5
     },
     {
       "key": "ttm_p50",
       "label": "Median time-to-merge",
-      "display": "6.9",
-      "sub": "p90: 126.4d",
+      "display": "7.8",
+      "sub": "p90: 74.5d",
       "unit": "d",
-      "value": 6.9,
-      "yoy_pct": 38.00000000000001,
-      "yoy_prev": 5.0,
-      "mom_pct": 18.96551724137932,
+      "value": 7.8,
+      "yoy_pct": -12.359550561797757,
+      "yoy_prev": 8.9,
+      "mom_pct": 13.043478260869556,
       "trend": [
-        5.0,
         8.9,
         7.0,
         10.1,
@@ -106,27 +105,27 @@
         8.0,
         8.5,
         5.8,
-        6.9
+        6.9,
+        7.8
       ],
       "median_12": 8.25,
-      "p10_12": 5.53,
+      "p10_12": 5.91,
       "p90_12": 11.63
     },
     {
       "key": "reviewers",
       "label": "Active human reviewers",
-      "display": "125",
-      "sub": "vs 134 in Sep '25",
+      "display": "140",
+      "sub": "vs 130 in Oct '25",
       "unit": "",
-      "value": 125,
-      "yoy_pct": -6.7164179104477615,
-      "yoy_prev": 134,
-      "mom_pct": -0.7936507936507936,
+      "value": 140,
+      "yoy_pct": 7.6923076923076925,
+      "yoy_prev": 130,
+      "mom_pct": 12.0,
       "trend": [
-        134,
         130,
         105,
-        92,
+        93,
         109,
         118,
         131,
@@ -135,24 +134,24 @@
         110,
         114,
         126,
-        125
+        125,
+        140
       ],
-      "median_12": 122.0,
+      "median_12": 121.5,
       "p10_12": 105.4,
-      "p90_12": 131.0
+      "p90_12": 130.9
     },
     {
       "key": "open",
       "label": "Open PR backlog (month end)",
-      "display": "424",
-      "sub": "median age 70d \u00b7 62 older than 1 yr",
+      "display": "463",
+      "sub": "median age 72d \u00b7 63 older than 1 yr",
       "unit": "",
-      "value": 424,
-      "yoy_pct": 11.578947368421053,
-      "yoy_prev": 380,
-      "mom_pct": 9.278350515463918,
+      "value": 463,
+      "yoy_pct": 37.797619047619044,
+      "yoy_prev": 336,
+      "mom_pct": 9.19811320754717,
       "trend": [
-        380,
         336,
         345,
         346,
@@ -164,24 +163,24 @@
         341,
         363,
         388,
-        424
+        424,
+        463
       ],
       "median_12": 348.0,
       "p10_12": 336.5,
-      "p90_12": 378.4
+      "p90_12": 385.6
     },
     {
       "key": "new_contributors",
       "label": "First-time merged contributors",
-      "display": "15",
-      "sub": "27 opened their first PR this month",
+      "display": "5",
+      "sub": "24 opened their first PR this month",
       "unit": "",
-      "value": 15,
-      "yoy_pct": 1400.0,
-      "yoy_prev": 1,
-      "mom_pct": 36.36363636363637,
+      "value": 5,
+      "yoy_pct": -16.666666666666664,
+      "yoy_prev": 6,
+      "mom_pct": -66.66666666666666,
       "trend": [
-        1,
         6,
         4,
         5,
@@ -193,23 +192,23 @@
         6,
         6,
         11,
-        15
+        15,
+        5
       ],
       "median_12": 6.0,
-      "p10_12": 4.0,
-      "p90_12": 7.800000000000001
+      "p10_12": 4.1,
+      "p90_12": 10.700000000000001
     }
   ],
   "scorecard": [
     {
       "group": "Throughput",
       "metric": "Merged PRs (bitcoin/bitcoin)",
-      "display": "144",
-      "mom": "-3.4%",
-      "yoy": "+69.4%",
-      "median_12": "110",
+      "display": "148",
+      "mom": "+2.8%",
+      "yoy": "+49.5%",
+      "median_12": "114",
       "trend": [
-        85,
         99,
         91,
         90,
@@ -221,7 +220,8 @@
         107,
         116,
         149,
-        144
+        144,
+        148
       ],
       "status": "Normal",
       "good_direction": "up"
@@ -229,12 +229,11 @@
     {
       "group": "Throughput",
       "metric": "Merged PRs (bitcoin-core/gui)",
-      "display": "0",
-      "mom": "-3",
-      "yoy": "-2",
+      "display": "1",
+      "mom": "+1",
+      "yoy": "+1",
       "median_12": "2",
       "trend": [
-        2,
         0,
         5,
         2,
@@ -246,7 +245,8 @@
         0,
         4,
         3,
-        0
+        0,
+        1
       ],
       "status": "Normal",
       "good_direction": "up"
@@ -254,12 +254,11 @@
     {
       "group": "Throughput",
       "metric": "Merged PRs (secp256k1 library)",
-      "display": "12",
-      "mom": "-1",
-      "yoy": "+1",
+      "display": "14",
+      "mom": "+2",
+      "yoy": "+8",
       "median_12": "8",
       "trend": [
-        11,
         6,
         4,
         6,
@@ -271,7 +270,8 @@
         15,
         15,
         13,
-        12
+        12,
+        14
       ],
       "status": "Normal",
       "good_direction": "up"
@@ -279,12 +279,11 @@
     {
       "group": "Velocity",
       "metric": "Median time-to-merge (p50)",
-      "display": "6.9d",
-      "mom": "+1.1d",
-      "yoy": "+1.9d",
+      "display": "7.8d",
+      "mom": "+0.9d",
+      "yoy": "-1.1d",
       "median_12": "8.2d",
       "trend": [
-        5.0,
         8.9,
         7.0,
         10.1,
@@ -296,7 +295,8 @@
         8.0,
         8.5,
         5.8,
-        6.9
+        6.9,
+        7.8
       ],
       "status": "Normal",
       "good_direction": "down"
@@ -304,12 +304,11 @@
     {
       "group": "Velocity",
       "metric": "Long-tail time-to-merge (p90)",
-      "display": "126.4d",
-      "mom": "+28.3d",
-      "yoy": "+90.1d",
+      "display": "74.5d",
+      "mom": "-51.9d",
+      "yoy": "-81.8d",
       "median_12": "158.4d",
       "trend": [
-        36.3,
         156.3,
         177.0,
         168.5,
@@ -321,23 +320,23 @@
         69.9,
         151.2,
         98.1,
-        126.4
+        126.4,
+        74.5
       ],
-      "status": "Normal",
+      "status": "Low",
       "good_direction": "down"
     },
     {
       "group": "Review Rigor",
       "metric": "Unique human reviewers",
-      "display": "125",
-      "mom": "-0.8%",
-      "yoy": "-6.7%",
+      "display": "140",
+      "mom": "+12.0%",
+      "yoy": "+7.7%",
       "median_12": "122",
       "trend": [
-        134,
         130,
         105,
-        92,
+        93,
         109,
         118,
         131,
@@ -346,23 +345,23 @@
         110,
         114,
         126,
-        125
+        125,
+        140
       ],
-      "status": "Normal",
+      "status": "High",
       "good_direction": "up"
     },
     {
       "group": "Review Rigor",
       "metric": "Substantive review comments",
-      "display": "2,151",
-      "mom": "+4.8%",
-      "yoy": "+33.0%",
-      "median_12": "1,796",
+      "display": "2,023",
+      "mom": "-5.8%",
+      "yoy": "+20.3%",
+      "median_12": "1,888",
       "trend": [
-        1617,
-        1683,
+        1682,
         1593,
-        1374,
+        1375,
         1909,
         2116,
         2478,
@@ -371,20 +370,20 @@
         1868,
         1723,
         2052,
-        2151
+        2147,
+        2023
       ],
-      "status": "High",
+      "status": "Normal",
       "good_direction": "up"
     },
     {
       "group": "Review Rigor",
       "metric": "Median unique ACKers per merged PR",
-      "display": "3.0",
-      "mom": "+1.0",
+      "display": "2.0",
+      "mom": "-1.0",
       "yoy": "+0.0",
       "median_12": "2.0",
       "trend": [
-        3.0,
         2.0,
         2.0,
         2.0,
@@ -396,20 +395,20 @@
         2.0,
         2.0,
         2.0,
-        3.0
+        3.0,
+        2.0
       ],
-      "status": "High",
+      "status": "Normal",
       "good_direction": "up"
     },
     {
       "group": "Backlog",
       "metric": "Open pull requests (month end)",
-      "display": "424",
-      "mom": "+9.3%",
-      "yoy": "+11.6%",
+      "display": "463",
+      "mom": "+9.2%",
+      "yoy": "+37.8%",
       "median_12": "348",
       "trend": [
-        380,
         336,
         345,
         346,
@@ -421,7 +420,8 @@
         341,
         363,
         388,
-        424
+        424,
+        463
       ],
       "status": "High",
       "good_direction": "down"
@@ -429,12 +429,11 @@
     {
       "group": "Backlog",
       "metric": "Open PRs older than 90 days",
-      "display": "185",
-      "mom": "-3.6%",
-      "yoy": "-21.6%",
-      "median_12": "200",
+      "display": "195",
+      "mom": "+5.4%",
+      "yoy": "-12.2%",
+      "median_12": "189",
       "trend": [
-        236,
         222,
         216,
         218,
@@ -446,7 +445,8 @@
         181,
         186,
         192,
-        185
+        185,
+        195
       ],
       "status": "Normal",
       "good_direction": "down"
@@ -454,12 +454,11 @@
     {
       "group": "Governance",
       "metric": "Top maintainer merge share",
-      "display": "41.7%",
-      "mom": "-12.0 pts",
-      "yoy": "-12.4 pts",
-      "median_12": "48.5%",
+      "display": "45.3%",
+      "mom": "+3.6 pts",
+      "yoy": "-12.3 pts",
+      "median_12": "42.7%",
       "trend": [
-        54.1,
         57.6,
         70.3,
         72.2,
@@ -471,7 +470,8 @@
         42.1,
         35.3,
         53.7,
-        41.7
+        41.7,
+        45.3
       ],
       "status": "Normal",
       "good_direction": "down"
@@ -479,12 +479,11 @@
     {
       "group": "Governance",
       "metric": "Self-merges (excl. backports & subtrees)",
-      "display": "3",
-      "mom": "-3",
-      "yoy": "-12",
-      "median_12": "6",
+      "display": "9",
+      "mom": "+6",
+      "yoy": "-4",
+      "median_12": "4",
       "trend": [
-        15,
         13,
         11,
         9,
@@ -496,7 +495,8 @@
         0,
         5,
         6,
-        3
+        3,
+        9
       ],
       "status": "Normal",
       "good_direction": "down"
@@ -505,162 +505,171 @@
   "shipped": {
     "items": [
       {
-        "pr": 34861,
-        "title": "wallet: Add importdescriptors interface",
-        "short_title": "Wallet: Add importdescriptors interface",
-        "summary": "This PR introduces a new interface for importing output descriptors into the wallet, making it easier and more reliable to manage complex sets of add\u2026",
-        "domain": "Wallet",
-        "subsystem": "Wallet",
-        "impact": "Wallet & User Tools",
-        "author": "polespinasa",
-        "author_name": "Pol Espinasa",
-        "reviews": 91,
-        "acks": 5,
-        "url": "https://github.com/bitcoin/bitcoin/pull/34861"
-      },
-      {
-        "pr": 29278,
-        "title": "Wallet: Add `maxfeerate` wallet startup option",
-        "short_title": "Wallet: Add `maxfeerate` wallet startup option",
-        "summary": "This PR introduces the `maxfeerate` wallet startup configuration option to Bitcoin Core.",
-        "domain": "Wallet",
-        "subsystem": "Wallet",
-        "impact": "Wallet & User Tools",
-        "author": "ismaelsadeeq",
-        "author_name": "Abubakar Sadiq Ismail",
-        "reviews": 71,
-        "acks": 4,
-        "url": "https://github.com/bitcoin/bitcoin/pull/29278"
-      },
-      {
-        "pr": 33593,
-        "title": "guix: Use UCRT runtime for Windows release binaries",
-        "short_title": "Guix: Use UCRT runtime for Windows release binaries",
-        "summary": "This PR updates the Guix build system to use the Universal C Runtime (UCRT) for Windows release binaries.",
-        "domain": "Build & CI",
-        "subsystem": "Build & CI",
-        "impact": "Maintenance & Tech Debt",
-        "author": "hebasto",
-        "author_name": "Hennadii Stepanov",
-        "reviews": 65,
-        "acks": 3,
-        "url": "https://github.com/bitcoin/bitcoin/pull/33593"
-      },
-      {
-        "pr": 35436,
-        "title": "wallet: Add addHDkey interface",
-        "short_title": "Wallet: Add addHDkey interface",
-        "summary": "This PR introduces a new `addHDkey` RPC interface to the wallet, allowing users to import individual Hierarchical Deterministic (HD) keys.",
-        "domain": "Wallet",
-        "subsystem": "Wallet",
-        "impact": "Wallet & User Tools",
-        "author": "pseudoramdom",
-        "author_name": "pseudoramdom",
-        "reviews": 51,
-        "acks": 5,
-        "url": "https://github.com/bitcoin/bitcoin/pull/35436"
-      },
-      {
-        "pr": 35301,
-        "title": "Silent Payments: Implement bip352 (take 2)",
-        "short_title": "Silent Payments: Implement bip352",
-        "summary": "This PR advances the implementation of BIP352, the specification for Silent Payments, within Bitcoin Core.",
-        "domain": "Wallet",
-        "subsystem": "Wallet",
+        "pr": 35037,
+        "title": "ipc: support per-address max-connections options on -ipcbind",
+        "short_title": "Ipc: support per-address max-connections options on -ipcbind",
+        "summary": "This PR enhances the Inter-Process Communication (IPC) interface by allowing users to specify a maximum number of connections for each individual IPC\u2026",
+        "domain": "Node & Storage",
+        "subsystem": "Node & Storage",
         "impact": "Network & Privacy",
-        "author": "Eunovo",
-        "author_name": "Oghenovo Usiwoma",
-        "reviews": 51,
+        "author": "enirox001",
+        "author_name": "Enoch Azariah",
+        "reviews": 57,
+        "acks": 5,
+        "url": "https://github.com/bitcoin/bitcoin/pull/35037"
+      },
+      {
+        "pr": 29843,
+        "title": "policy: Allow non-standard scripts with -acceptnonstdtxn=1 (test nets only)",
+        "short_title": "Allow non-standard scripts with -acceptnonstdtxn=1 (test net\u2026",
+        "summary": "This PR introduces a new configuration option, `-acceptnonstdtxn=1`, specifically for test networks.",
+        "domain": "Mempool & Policy",
+        "subsystem": "Mempool & Policy",
+        "impact": "Network & Privacy",
+        "author": "ajtowns",
+        "author_name": "Anthony Towns",
+        "reviews": 41,
         "acks": 3,
-        "url": "https://github.com/bitcoin/bitcoin/pull/35301"
+        "url": "https://github.com/bitcoin/bitcoin/pull/29843"
+      },
+      {
+        "pr": 34374,
+        "title": "kernel: use struct-based logging and simplify logging interface",
+        "short_title": "Use struct-based logging and simplify logging interface",
+        "summary": "This PR updates the core logging system in the kernel module to use a structured format and simplifies its interface.",
+        "domain": "Consensus & Validation",
+        "subsystem": "Consensus & Validation",
+        "impact": "Strategic Initiatives",
+        "author": "stickies-v",
+        "author_name": "stickies-v",
+        "reviews": 36,
+        "acks": 3,
+        "url": "https://github.com/bitcoin/bitcoin/pull/34374"
+      },
+      {
+        "pr": 34213,
+        "title": "net: preserve anchors when network is disabled",
+        "short_title": "Net: preserve anchors when network is disabled",
+        "summary": "This PR ensures that network anchor nodes are preserved even when the network interface is temporarily disabled, allowing for faster reconnection upo\u2026",
+        "domain": "P2P & Network",
+        "subsystem": "P2P & Network",
+        "impact": "Network & Privacy",
+        "author": "brunoerg",
+        "author_name": "Bruno Garcia",
+        "reviews": 33,
+        "acks": 6,
+        "url": "https://github.com/bitcoin/bitcoin/pull/34213"
+      },
+      {
+        "pr": 36449,
+        "title": "addrman: use uniform sampling inside buckets",
+        "short_title": "Addrman: use uniform sampling inside buckets",
+        "summary": "This PR improves the address manager's peer selection logic by ensuring more uniform sampling within its buckets.",
+        "domain": "P2P & Network",
+        "subsystem": "P2P & Network",
+        "impact": "Network & Privacy",
+        "author": "sipa",
+        "author_name": "Pieter Wuille",
+        "reviews": 29,
+        "acks": 7,
+        "url": "https://github.com/bitcoin/bitcoin/pull/36449"
       }
     ],
     "domains": [
       {
-        "name": "Wallet",
+        "name": "Node & Storage",
         "items": [
           {
-            "pr": 34861,
-            "title": "wallet: Add importdescriptors interface",
-            "short_title": "Wallet: Add importdescriptors interface",
-            "summary": "This PR introduces a new interface for importing output descriptors into the wallet, making it easier and more reliable to manage complex sets of add\u2026",
-            "domain": "Wallet",
-            "subsystem": "Wallet",
-            "impact": "Wallet & User Tools",
-            "author": "polespinasa",
-            "author_name": "Pol Espinasa",
-            "reviews": 91,
-            "acks": 5,
-            "url": "https://github.com/bitcoin/bitcoin/pull/34861"
-          },
-          {
-            "pr": 29278,
-            "title": "Wallet: Add `maxfeerate` wallet startup option",
-            "short_title": "Wallet: Add `maxfeerate` wallet startup option",
-            "summary": "This PR introduces the `maxfeerate` wallet startup configuration option to Bitcoin Core.",
-            "domain": "Wallet",
-            "subsystem": "Wallet",
-            "impact": "Wallet & User Tools",
-            "author": "ismaelsadeeq",
-            "author_name": "Abubakar Sadiq Ismail",
-            "reviews": 71,
-            "acks": 4,
-            "url": "https://github.com/bitcoin/bitcoin/pull/29278"
-          },
-          {
-            "pr": 35436,
-            "title": "wallet: Add addHDkey interface",
-            "short_title": "Wallet: Add addHDkey interface",
-            "summary": "This PR introduces a new `addHDkey` RPC interface to the wallet, allowing users to import individual Hierarchical Deterministic (HD) keys.",
-            "domain": "Wallet",
-            "subsystem": "Wallet",
-            "impact": "Wallet & User Tools",
-            "author": "pseudoramdom",
-            "author_name": "pseudoramdom",
-            "reviews": 51,
-            "acks": 5,
-            "url": "https://github.com/bitcoin/bitcoin/pull/35436"
-          },
-          {
-            "pr": 35301,
-            "title": "Silent Payments: Implement bip352 (take 2)",
-            "short_title": "Silent Payments: Implement bip352",
-            "summary": "This PR advances the implementation of BIP352, the specification for Silent Payments, within Bitcoin Core.",
-            "domain": "Wallet",
-            "subsystem": "Wallet",
+            "pr": 35037,
+            "title": "ipc: support per-address max-connections options on -ipcbind",
+            "short_title": "Ipc: support per-address max-connections options on -ipcbind",
+            "summary": "This PR enhances the Inter-Process Communication (IPC) interface by allowing users to specify a maximum number of connections for each individual IPC\u2026",
+            "domain": "Node & Storage",
+            "subsystem": "Node & Storage",
             "impact": "Network & Privacy",
-            "author": "Eunovo",
-            "author_name": "Oghenovo Usiwoma",
-            "reviews": 51,
-            "acks": 3,
-            "url": "https://github.com/bitcoin/bitcoin/pull/35301"
+            "author": "enirox001",
+            "author_name": "Enoch Azariah",
+            "reviews": 57,
+            "acks": 5,
+            "url": "https://github.com/bitcoin/bitcoin/pull/35037"
           }
         ]
       },
       {
-        "name": "Build & CI",
+        "name": "Mempool & Policy",
         "items": [
           {
-            "pr": 33593,
-            "title": "guix: Use UCRT runtime for Windows release binaries",
-            "short_title": "Guix: Use UCRT runtime for Windows release binaries",
-            "summary": "This PR updates the Guix build system to use the Universal C Runtime (UCRT) for Windows release binaries.",
-            "domain": "Build & CI",
-            "subsystem": "Build & CI",
-            "impact": "Maintenance & Tech Debt",
-            "author": "hebasto",
-            "author_name": "Hennadii Stepanov",
-            "reviews": 65,
+            "pr": 29843,
+            "title": "policy: Allow non-standard scripts with -acceptnonstdtxn=1 (test nets only)",
+            "short_title": "Allow non-standard scripts with -acceptnonstdtxn=1 (test net\u2026",
+            "summary": "This PR introduces a new configuration option, `-acceptnonstdtxn=1`, specifically for test networks.",
+            "domain": "Mempool & Policy",
+            "subsystem": "Mempool & Policy",
+            "impact": "Network & Privacy",
+            "author": "ajtowns",
+            "author_name": "Anthony Towns",
+            "reviews": 41,
             "acks": 3,
-            "url": "https://github.com/bitcoin/bitcoin/pull/33593"
+            "url": "https://github.com/bitcoin/bitcoin/pull/29843"
+          }
+        ]
+      },
+      {
+        "name": "Consensus & Validation",
+        "items": [
+          {
+            "pr": 34374,
+            "title": "kernel: use struct-based logging and simplify logging interface",
+            "short_title": "Use struct-based logging and simplify logging interface",
+            "summary": "This PR updates the core logging system in the kernel module to use a structured format and simplifies its interface.",
+            "domain": "Consensus & Validation",
+            "subsystem": "Consensus & Validation",
+            "impact": "Strategic Initiatives",
+            "author": "stickies-v",
+            "author_name": "stickies-v",
+            "reviews": 36,
+            "acks": 3,
+            "url": "https://github.com/bitcoin/bitcoin/pull/34374"
+          }
+        ]
+      },
+      {
+        "name": "P2P & Network",
+        "items": [
+          {
+            "pr": 34213,
+            "title": "net: preserve anchors when network is disabled",
+            "short_title": "Net: preserve anchors when network is disabled",
+            "summary": "This PR ensures that network anchor nodes are preserved even when the network interface is temporarily disabled, allowing for faster reconnection upo\u2026",
+            "domain": "P2P & Network",
+            "subsystem": "P2P & Network",
+            "impact": "Network & Privacy",
+            "author": "brunoerg",
+            "author_name": "Bruno Garcia",
+            "reviews": 33,
+            "acks": 6,
+            "url": "https://github.com/bitcoin/bitcoin/pull/34213"
+          },
+          {
+            "pr": 36449,
+            "title": "addrman: use uniform sampling inside buckets",
+            "short_title": "Addrman: use uniform sampling inside buckets",
+            "summary": "This PR improves the address manager's peer selection logic by ensuring more uniform sampling within its buckets.",
+            "domain": "P2P & Network",
+            "subsystem": "P2P & Network",
+            "impact": "Network & Privacy",
+            "author": "sipa",
+            "author_name": "Pieter Wuille",
+            "reviews": 29,
+            "acks": 7,
+            "url": "https://github.com/bitcoin/bitcoin/pull/36449"
           }
         ]
       }
     ],
-    "merged_count": 144,
+    "merged_count": 148,
     "subsystem_trend": {
       "months": [
-        "Sep '25",
         "Oct '25",
         "Nov '25",
         "Dec '25",
@@ -672,11 +681,11 @@
         "Jun '26",
         "Jul '26",
         "Aug '26",
-        "Sep '26"
+        "Sep '26",
+        "Oct '26"
       ],
       "series": {
         "Consensus & Validation": [
-          2.4,
           1.0,
           7.7,
           7.8,
@@ -688,10 +697,10 @@
           3.7,
           5.2,
           2.7,
-          4.2
+          4.2,
+          2.0
         ],
         "P2P & Network": [
-          9.4,
           4.0,
           3.3,
           4.4,
@@ -703,10 +712,10 @@
           6.5,
           10.3,
           5.4,
-          5.6
+          5.6,
+          7.4
         ],
         "Wallet": [
-          4.7,
           2.0,
           2.2,
           2.2,
@@ -718,11 +727,11 @@
           5.6,
           6.9,
           14.1,
-          14.6
+          14.6,
+          4.7
         ],
         "RPC & Interfaces": [
-          5.9,
-          2.0,
+          1.0,
           4.4,
           3.3,
           2.1,
@@ -733,11 +742,11 @@
           4.7,
           6.9,
           10.7,
-          9.7
+          9.7,
+          5.4
         ],
         "Node & Storage": [
-          4.7,
-          3.0,
+          4.0,
           5.5,
           11.1,
           5.6,
@@ -748,10 +757,10 @@
           7.5,
           10.3,
           4.7,
-          8.3
+          8.3,
+          4.7
         ],
         "Tests & QA": [
-          23.5,
           37.4,
           31.9,
           28.9,
@@ -763,10 +772,10 @@
           41.1,
           21.6,
           28.9,
-          24.3
+          24.3,
+          40.5
         ],
         "Build & CI": [
-          11.8,
           10.1,
           19.8,
           10.0,
@@ -778,10 +787,10 @@
           8.4,
           12.1,
           8.1,
-          9.0
+          9.0,
+          3.4
         ],
         "Maintenance": [
-          27.1,
           29.3,
           23.1,
           23.3,
@@ -793,10 +802,10 @@
           14.0,
           19.0,
           20.1,
-          16.0
+          16.0,
+          23.6
         ],
         "Other": [
-          10.6,
           11.1,
           2.2,
           8.9,
@@ -808,54 +817,55 @@
           8.4,
           7.8,
           5.4,
-          8.3
+          8.3,
+          8.1
         ]
       },
       "current": [
         {
           "name": "Tests & QA",
-          "pct": 24.3,
-          "count": 35
+          "pct": 40.5,
+          "count": 60
         },
         {
           "name": "Maintenance",
-          "pct": 16.0,
-          "count": 23
-        },
-        {
-          "name": "Wallet",
-          "pct": 14.6,
-          "count": 21
-        },
-        {
-          "name": "RPC & Interfaces",
-          "pct": 9.7,
-          "count": 14
-        },
-        {
-          "name": "Build & CI",
-          "pct": 9.0,
-          "count": 13
+          "pct": 23.6,
+          "count": 35
         },
         {
           "name": "Other",
-          "pct": 8.3,
-          "count": 12
-        },
-        {
-          "name": "Node & Storage",
-          "pct": 8.3,
+          "pct": 8.1,
           "count": 12
         },
         {
           "name": "P2P & Network",
-          "pct": 5.6,
+          "pct": 7.4,
+          "count": 11
+        },
+        {
+          "name": "RPC & Interfaces",
+          "pct": 5.4,
           "count": 8
         },
         {
+          "name": "Node & Storage",
+          "pct": 4.7,
+          "count": 7
+        },
+        {
+          "name": "Wallet",
+          "pct": 4.7,
+          "count": 7
+        },
+        {
+          "name": "Build & CI",
+          "pct": 3.4,
+          "count": 5
+        },
+        {
           "name": "Consensus & Validation",
-          "pct": 4.2,
-          "count": 6
+          "pct": 2.0,
+          "count": 3
         }
       ]
     }
@@ -925,195 +935,146 @@
     ],
     "release": {
       "version": "32.0",
-      "closed": 123,
-      "open": 4,
-      "total_prs": 627,
-      "rc": "32.0rc2",
-      "status": "Release candidate testing (32.0rc2)",
-      "blockers": [
-        {
-          "pr": 36277,
-          "title": "net: always complete all initial private broadcast connections",
-          "author": "andrewtoth",
-          "url": "https://github.com/bitcoin/bitcoin/pull/36277"
-        },
-        {
-          "pr": 36303,
-          "title": "http: Log bytes received from client, use to replace receive-throttle regression test",
-          "author": "pinheadmz",
-          "url": "https://github.com/bitcoin/bitcoin/pull/36303"
-        },
-        {
-          "pr": 36340,
-          "title": "util: cap Sock::WaitMany timeout to fix -rpcclienttimeout=0 on macOS",
-          "author": "kriss39",
-          "url": "https://github.com/bitcoin/bitcoin/pull/36340"
-        },
-        {
-          "pr": 36427,
-          "title": "[32.x] More Backports",
-          "author": "fanquake",
-          "url": "https://github.com/bitcoin/bitcoin/pull/36427"
-        }
-      ],
+      "closed": 131,
+      "open": 0,
+      "total_prs": 700,
+      "rc": null,
+      "status": "In development",
+      "blockers": [],
       "highlights": [
-        "For Wallet Developers & Users: This release significantly upgrades wallet capabilities with the implementation of BIP 370 PSBTv2, enabling more flexible and complex transaction construction, alongside new RPCs for granular HD key control and improved descriptor handling.",
-        "For Node Runners: Performance and resource efficiency are boosted through parallel fetching of transaction prevouts during block validation, leading to faster initial block download, reduced disk space for the transaction index (`txindex`), and optimized UTXO cache management with a new `dbcache` setter.",
-        "For Node Runners: Network robustness and privacy are enhanced by increasing inbound capacity for block-relay peers, shifting to global transaction rate limits to better resist flooding attacks, and improving privacy by preventing 'feeler' connections from participating in address relay."
+        "For Wallet Developers: Support for BIP 370 (PSBTv2) significantly enhances the flexibility and capabilities for constructing complex transactions, making advanced use cases more accessible.",
+        "For Node Runners: Initial block download (IBD) and block validation are significantly accelerated by fetching previous transaction outputs in parallel, leading to faster syncing for new nodes and more efficient block processing.",
+        "For Node Operators: A new mempool-based fee estimation algorithm helps reduce fee overestimation, allowing users to avoid paying unnecessarily high transaction fees during periods of rapidly changing network congestion."
       ]
     }
   },
   "people": {
     "mergers": [
       {
-        "handle": "sedited",
-        "name": "Sebastian Kung",
-        "count": 60,
-        "share": 41.7
-      },
-      {
         "handle": "fanquake",
         "name": "Michael Ford",
-        "count": 51,
-        "share": 35.4
+        "count": 67,
+        "share": 45.3
+      },
+      {
+        "handle": "sedited",
+        "name": "Reproducibility Matters",
+        "count": 64,
+        "share": 43.2
+      },
+      {
+        "handle": "hebasto",
+        "name": "Hennadii Stepanov",
+        "count": 9,
+        "share": 6.1
       },
       {
         "handle": "achow101",
         "name": "Ava Chow",
-        "count": 23,
-        "share": 16.0
-      },
-      {
-        "handle": "hebasto",
-        "name": "Hennadii Stepanov",
         "count": 6,
-        "share": 4.2
+        "share": 4.1
       },
       {
         "handle": "ryanofsky",
         "name": "Russell Yanofsky",
-        "count": 4,
-        "share": 2.8
+        "count": 2,
+        "share": 1.4
       }
     ],
-    "merges_attributed": 144,
+    "merges_attributed": 148,
     "reviewers": [
-      {
-        "handle": "sedited",
-        "name": "Sebastian Kung",
-        "count": 176,
-        "share": 8.2
-      },
       {
         "handle": "maflcko",
         "name": "MarcoFalke",
-        "count": 153,
-        "share": 7.1
+        "count": 223,
+        "share": 11.0
+      },
+      {
+        "handle": "sedited",
+        "name": "Reproducibility Matters",
+        "count": 167,
+        "share": 8.3
       },
       {
         "handle": "fanquake",
         "name": "Michael Ford",
-        "count": 112,
+        "count": 105,
         "share": 5.2
       },
       {
         "handle": "hebasto",
         "name": "Hennadii Stepanov",
-        "count": 111,
-        "share": 5.2
+        "count": 100,
+        "share": 4.9
+      },
+      {
+        "handle": "fametrano",
+        "name": "Ferdinando M. Ametrano",
+        "count": 89,
+        "share": 4.4
       },
       {
         "handle": "l0rinc",
         "name": "Lorinc Pap",
-        "count": 102,
-        "share": 4.7
-      },
-      {
-        "handle": "willcl-ark",
-        "name": "William Madden",
-        "count": 92,
-        "share": 4.3
+        "count": 82,
+        "share": 4.1
       }
     ],
-    "review_events": 2151,
-    "top3_review_share": 20.5,
+    "review_events": 2023,
+    "top3_review_share": 24.5,
     "concentration": "Distributed",
     "funnel": {
-      "active": 147,
+      "active": 155,
       "prev_active": 147,
-      "returned": 85,
-      "retention": 57.8,
-      "new_count": 15,
+      "returned": 97,
+      "retention": 66.0,
+      "new_count": 5,
       "new_handles": [
-        "8144225309",
-        "AgusR7",
-        "Bicaru20",
-        "David-Uka",
-        "FlashWayne",
-        "KY-U",
-        "LittleYier",
-        "Rob1Ham",
-        "alhudz",
-        "arejula27",
-        "craigraw",
-        "jakubtrnka",
-        "kriss39",
-        "lucasdbr05",
-        "mercie-ux"
+        "Bruce039",
+        "amannx21",
+        "jcastros",
+        "kravens",
+        "yashspidey"
       ],
       "new_names": [
-        "8144225309",
-        "agustinrivera",
-        "Bicaru20",
-        "david-uka",
-        "FlashWayne",
-        "ky-u",
-        "littleyier",
-        "Rob Hamilton",
-        "Alhuda Khan",
-        "\u00cd\u00f1igo Ar\u00e9jula A\u00edsa",
-        "Craig Raw",
-        "Jakub Trnka",
-        "kriss39",
-        "lucasdbr05",
-        "mercie-ux"
-      ],
-      "openers_count": 27,
-      "openers_handles": [
-        "0xShadowX",
-        "Amlan2006",
-        "Ayoazeez26",
         "Bruce039",
-        "David-Uka",
-        "FlashWayne",
-        "JWEB0689",
-        "KY-U",
-        "LittleYier",
-        "MrHodlX",
-        "NAVEENKUMARKR777",
-        "Ronin95",
-        "Yudis-bit",
-        "aaron-leeb",
-        "ahsan-syed-32",
         "aman21-droid",
-        "craigraw",
-        "cuishuang",
-        "dianecloud",
-        "gjija",
-        "knorrium",
-        "kriss39",
-        "lucasdbr05",
-        "mertsaner",
-        "ronnakamoto",
-        "xnjfe377582639",
-        "zulh45980angu"
+        "Jehudi Castro-Sierra",
+        "Kevin Ravensberg",
+        "yashspidey"
+      ],
+      "openers_count": 24,
+      "openers_handles": [
+        "2gwdc25wkk-ctrl",
+        "AlleyBo55",
+        "Conradgabe",
+        "Jonathancombs782",
+        "Naomi-Gift",
+        "Ravan002",
+        "Romansage6",
+        "SirECMG",
+        "Snan0M",
+        "b1tflyyyy",
+        "bartoli",
+        "fallonayala11-cpu",
+        "ja7ad",
+        "jcastros",
+        "jespada",
+        "julianvanceblackwood",
+        "kravens",
+        "rahadbhuiya",
+        "reideromaone",
+        "rudeus112266",
+        "superuser547",
+        "treib-holdings",
+        "yashspidey",
+        "yusufyildiz34"
       ]
     }
   },
   "frontier": {
     "heatmap": {
       "months": [
-        "Oct '25",
         "Nov '25",
         "Dec '25",
         "Jan '26",
@@ -1124,14 +1085,14 @@
         "Jun '26",
         "Jul '26",
         "Aug '26",
-        "Sep '26"
+        "Sep '26",
+        "Oct '26"
       ],
       "topics": [
         {
           "key": "quantum",
           "name": "Quantum / PQC",
           "values": [
-            1,
             7,
             14,
             14,
@@ -1142,14 +1103,32 @@
             15,
             13,
             11,
-            9
+            9,
+            7
+          ]
+        },
+        {
+          "key": "mining",
+          "name": "Mining / Stratum v2",
+          "values": [
+            7,
+            8,
+            4,
+            6,
+            4,
+            3,
+            2,
+            8,
+            15,
+            9,
+            4,
+            10
           ]
         },
         {
           "key": "taproot",
           "name": "Taproot",
           "values": [
-            16,
             6,
             2,
             2,
@@ -1160,32 +1139,14 @@
             4,
             12,
             3,
-            4
-          ]
-        },
-        {
-          "key": "mining",
-          "name": "Mining / Stratum v2",
-          "values": [
-            7,
-            7,
-            8,
             4,
-            6,
-            4,
-            3,
-            2,
-            8,
-            14,
-            8,
-            3
+            6
           ]
         },
         {
           "key": "covenants",
           "name": "Covenants",
           "values": [
-            1,
             3,
             8,
             5,
@@ -1196,6 +1157,25 @@
             1,
             1,
             3,
+            4,
+            3
+          ]
+        },
+        {
+          "key": "utxo-sync",
+          "name": "UTXO & Sync",
+          "values": [
+            4,
+            5,
+            1,
+            2,
+            0,
+            1,
+            20,
+            5,
+            1,
+            3,
+            1,
             4
           ]
         },
@@ -1203,7 +1183,6 @@
           "key": "mempool-fees",
           "name": "Mempool & Fees",
           "values": [
-            11,
             3,
             6,
             3,
@@ -1214,32 +1193,32 @@
             5,
             1,
             3,
-            0
+            0,
+            2
           ]
         },
         {
-          "key": "utxo-sync",
-          "name": "UTXO & Sync",
+          "key": "consensus-cleanup",
+          "name": "Consensus Cleanup",
           "values": [
+            1,
+            4,
             9,
             4,
-            5,
-            1,
             2,
+            1,
+            4,
+            11,
+            0,
             0,
             1,
-            20,
-            5,
-            1,
-            2,
-            1
+            3
           ]
         },
         {
           "key": "bip-process",
           "name": "BIP Process",
           "values": [
-            1,
             19,
             5,
             5,
@@ -1249,104 +1228,106 @@
             2,
             2,
             0,
-            5,
-            1
-          ]
-        },
-        {
-          "key": "core-dev",
-          "name": "Core Dev",
-          "values": [
-            14,
-            3,
-            0,
             4,
             1,
-            1,
-            3,
-            2,
-            4,
-            5,
-            1,
-            3
+            0
           ]
         }
       ]
     },
     "threads": [
       {
-        "title": "Bounds on chain length with BIP-54 timewarp fixes",
+        "title": "TCP hole punching for Bitcoin nodes behind home NATs?",
         "source": "Delving",
-        "messages": 28,
+        "messages": 16,
         "authors": [
-          "Pieter Wuille",
-          "Zawy"
+          "0xB10C",
+          "Anthony Towns",
+          "Jonathan Harvey-Buschel"
         ],
-        "url": "https://delvingbitcoin.org/t/bounds-on-chain-length-with-bip-54-timewarp-fixes/2899/1"
+        "url": "https://delvingbitcoin.org/t/tcp-hole-punching-for-bitcoin-nodes-behind-home-nats/2497/18"
       },
       {
-        "title": "PQC output type discussion",
+        "title": "What does \"post-quantum\" actually mean for a Bitcoin L2 when settlement still happens on a",
         "source": "Delving",
-        "messages": 21,
+        "messages": 8,
         "authors": [
-          "Antoine Riard",
-          "conduition",
-          "Pieter Wuille"
+          "user1",
+          "Hal_03",
+          "Adam Gibson"
         ],
-        "url": "https://delvingbitcoin.org/t/pqc-output-type-discussion/2749/18"
+        "url": "https://delvingbitcoin.org/t/what-does-post-quantum-actually-mean-for-a-bitcoin-l2-when-settlement-still-happens-on-a-non-pq-l1/2715/6"
       },
       {
-        "title": "Standardizing an exposure classification for existing outputs (pre-BIP)",
+        "title": "Shielded Bitcoin: Private Transfers on the Bitcoin L1",
         "source": "Delving",
-        "messages": 14,
+        "messages": 7,
         "authors": [
-          "Duncan0k",
-          "Anzus",
-          "Murch"
+          "ZmnSCPxj jxPCSnmZ",
+          "ClaraShk",
+          "Adam Gibson"
         ],
-        "url": "https://delvingbitcoin.org/t/standardizing-an-exposure-classification-for-existing-outputs-pre-bip/2866/1"
+        "url": "https://delvingbitcoin.org/t/shielded-bitcoin-private-transfers-on-the-bitcoin-l1/2912/7"
       },
       {
-        "title": "Standardizing public key exposure classification for existing outputs",
+        "title": "Lichen: L2s In CHannels ENforced on bitcoin",
         "source": "Mailing List",
-        "messages": 4,
+        "messages": 2,
         "authors": [
-          "duncan0k",
-          "conduition"
+          "waxwing/ AdamISZ",
+          "Dustin Ray"
         ],
-        "url": "https://gnusha.org/pi/bitcoindev/010001a06dd4cdd9-b8082042-8750-4e9a-917e-2053c919e4c4-000000@email.amazonses.com"
+        "url": "https://gnusha.org/pi/bitcoindev/9dd171c9-e4fa-4b4d-b0d6-33bc46e48b30n@googlegroups.com"
       }
     ],
     "meetings": [
-      "Fuzzing Working Group: dergoegge announced his departure from full-time contribution, with his projects and security contact responsibilities transitioning to Brink's Ma\u2026",
-      "QML GUI Working Group: johnny9dev reported ongoing work on design, issue resolution, and staging, with no significant updates this week.",
-      "32.0 Release Candidate Testing: sedited announced the availability of 32.0rc2 binaries for community testing.",
-      "QA Working Group Update: brunoerg reported no update this week, with a significant update planned for next week."
+      "Fuzzing WG: No update provided by eugenesiegel.",
+      "QML GUI WG: johnny9dev reported integration test fixtures merged.",
+      "QA WG: brunoerg uploaded mutation testing results for `src/node/blockstorage.cpp` to mutanthub.space, highlighting interesting cases.",
+      "Release Process Efficiency: stickies-v noted the rapid TCP OOM vulnerability release (2026-10-23 to 2026-10-28) and proposed reviewing release notes only in the initial\u2026"
     ],
     "actions": [
-      "Community members are requested to test the 32.0rc2 binaries, using issue #36315 for tracking feedback and referring to the linked release notes and\u2026",
-      "dergoegge will open PRs to remove himself as a security contact by the end of the week.",
-      "Review remaining items in milestone 84 for release testing."
+      "Review mutation testing results for `src/node/blockstorage.cpp` on mutanthub.space (brunoerg).",
+      "Discuss proposals for streamlining the release note review process (stickies-v).",
+      "eugenesiegel: Open an issue for the minor database consistency issues found during fuzzing."
     ],
     "volume": {
-      "threads": 58,
-      "messages": 183,
+      "threads": 85,
+      "messages": 157,
       "by_source": {
-        "Delving": 34,
-        "Mailing List": 24
+        "Delving": 63,
+        "Mailing List": 22
       },
       "meetings": 4
     }
   },
   "metrics": {
     "current": {
+      "merged": 148,
+      "gui_merged": 1,
+      "secp_merged": 14,
+      "ttm_p50": 7.8,
+      "ttm_p90": 74.5,
+      "reviewers": 140,
+      "review_comments": 2023,
+      "median_ackers": 2.0,
+      "open": 463,
+      "open_gt90": 195,
+      "open_gt365": 63,
+      "open_median_age": 72.0,
+      "top_merger_share": 45.3,
+      "self_merges": 9,
+      "new_contributors": 5,
+      "first_time_openers": 24
+    },
+    "previous": {
       "merged": 144,
       "gui_merged": 0,
       "secp_merged": 12,
       "ttm_p50": 6.9,
       "ttm_p90": 126.4,
       "reviewers": 125,
-      "review_comments": 2151,
+      "review_comments": 2147,
       "median_ackers": 3.0,
       "open": 424,
       "open_gt90": 185,
@@ -1357,41 +1338,23 @@
       "new_contributors": 15,
       "first_time_openers": 27
     },
-    "previous": {
-      "merged": 149,
-      "gui_merged": 3,
-      "secp_merged": 13,
-      "ttm_p50": 5.8,
-      "ttm_p90": 98.1,
-      "reviewers": 126,
-      "review_comments": 2052,
-      "median_ackers": 2.0,
-      "open": 388,
-      "open_gt90": 192,
-      "open_gt365": 67,
-      "open_median_age": 90.0,
-      "top_merger_share": 53.7,
-      "self_merges": 6,
-      "new_contributors": 11,
-      "first_time_openers": 26
-    },
     "year_ago": {
-      "merged": 85,
-      "gui_merged": 2,
-      "secp_merged": 11,
-      "ttm_p50": 5.0,
-      "ttm_p90": 36.3,
-      "reviewers": 134,
-      "review_comments": 1617,
-      "median_ackers": 3.0,
-      "open": 380,
-      "open_gt90": 236,
-      "open_gt365": 90,
-      "open_median_age": 136.0,
-      "top_merger_share": 54.1,
-      "self_merges": 15,
-      "new_contributors": 1,
-      "first_time_openers": 29
+      "merged": 99,
+      "gui_merged": 0,
+      "secp_merged": 6,
+      "ttm_p50": 8.9,
+      "ttm_p90": 156.3,
+      "reviewers": 130,
+      "review_comments": 1682,
+      "median_ackers": 2.0,
+      "open": 336,
+      "open_gt90": 222,
+      "open_gt365": 73,
+      "open_median_age": 140.5,
+      "top_merger_share": 57.6,
+      "self_merges": 13,
+      "new_contributors": 6,
+      "first_time_openers": 37
     }
   }
 }
