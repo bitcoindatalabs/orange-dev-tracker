@@ -1,9 +1,15 @@
 [
   {
+    "month": "2026-11",
+    "name": "November 2026",
+    "pdf": "https://raw.githubusercontent.com/bitcoindatalabs/bdl-report-assets/main/bitcoin/state_of_bitcoin_core_202611.pdf",
+    "isLatest": true
+  },
+  {
     "month": "2026-10",
     "name": "October 2026",
     "pdf": "https://raw.githubusercontent.com/bitcoindatalabs/bdl-report-assets/main/bitcoin/state_of_bitcoin_core_202610.pdf",
-    "isLatest": true
+    "isLatest": false
   },
   {
     "month": "2026-09",
